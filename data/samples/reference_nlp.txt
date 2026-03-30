@@ -1,0 +1,9 @@
+Natural language processing is a field of computer science and artificial intelligence concerned with the interactions between computers and human language. The goal of NLP is to enable computers to understand, interpret, and generate human language in a meaningful way.
+
+NLP combines computational linguistics with statistical, machine learning, and deep learning models. Rule-based approaches were common in early NLP systems, but modern approaches rely heavily on data-driven methods and large pre-trained models.
+
+Key NLP tasks include sentiment analysis, named entity recognition, machine translation, text summarisation, and question answering. Each of these tasks has seen dramatic improvements with the advent of transformer-based models like BERT, GPT, and T5.
+
+Transformer architectures, introduced in the paper Attention Is All You Need, have revolutionised NLP by enabling models to process entire sequences in parallel rather than sequentially. The self-attention mechanism allows transformers to capture long-range dependencies in text more effectively than previous architectures.
+
+Word embeddings like Word2Vec and GloVe represent words as dense vectors in a continuous space, capturing semantic relationships. More recent contextual embeddings from models like BERT produce different representations for the same word depending on its context in a sentence.

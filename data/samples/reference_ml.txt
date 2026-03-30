@@ -1,0 +1,9 @@
+Machine learning is a subset of artificial intelligence that focuses on building systems that learn from data. Unlike traditional programming where rules are explicitly coded, machine learning algorithms identify patterns in data and make decisions with minimal human intervention.
+
+Supervised learning uses labelled datasets to train models that can predict outcomes for new, unseen data. Common supervised learning algorithms include linear regression, decision trees, random forests, and support vector machines. The quality of predictions depends heavily on the quality and quantity of training data.
+
+Unsupervised learning finds hidden patterns in data without labelled responses. Clustering algorithms like K-means and hierarchical clustering group similar data points together. Dimensionality reduction techniques like PCA help visualise and compress high-dimensional data.
+
+Reinforcement learning trains agents to make sequences of decisions by rewarding desired behaviours and penalising undesired ones. The agent interacts with an environment and learns an optimal policy through trial and error. Applications include game playing, robotics, and autonomous vehicles.
+
+Deep learning, a subset of machine learning, uses neural networks with many layers to model complex patterns in large amounts of data. Convolutional neural networks excel at image recognition, while recurrent neural networks and transformers are designed for sequential data like text and time series.

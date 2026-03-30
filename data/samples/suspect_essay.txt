@@ -1,0 +1,9 @@
+Machine learning is a branch of artificial intelligence that focuses on building systems that learn from data. Rather than explicitly programming rules, ML algorithms identify patterns and make decisions with minimal human input.
+
+Deep learning uses neural networks with many layers to model complex patterns in large datasets. Convolutional neural networks are particularly good at image recognition tasks.
+
+Natural language processing combines computational linguistics with machine learning and deep learning models to enable computers to understand human language. Transformer architectures have revolutionised NLP by enabling models to process entire sequences in parallel.
+
+Quantum computing is an entirely different field that leverages quantum mechanical phenomena such as superposition and entanglement to perform computations that are infeasible for classical computers. Quantum supremacy refers to the point where quantum computers can solve problems that classical computers practically cannot.
+
+Blockchain technology provides a decentralised ledger system that ensures transparency and immutability of recorded transactions. Smart contracts on platforms like Ethereum enable automated execution of agreements without intermediaries.
